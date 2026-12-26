@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RRB NTPC – 30 Min Revision</title>
-<meta name="claude:search" content="A one-page last-minute revision sheet for the RRB NTPC exam, written in Hinglish. It covers art and culture, environment and national parks, biology, Alauddin Khalji, GST, the calendar odd-days method and current affairs from May to December 2026, in compact tables. It ends with a click-to-reveal quick quiz. Also known as a cheat sheet or one-liner notes.">
+<title>RRB NTPC – 1 Hour Revision</title>
+<meta name="claude:search" content="A one-page, one-hour final revision sheet for the RRB NTPC Graduate exam, written in Hinglish. It covers exam strategy, repeated maths and reasoning questions from previous papers with solved steps and tricks, number series patterns, polity articles, computer shortcuts, important days, art and culture, environment and national parks, biology, Alauddin Khalji, GST, the calendar odd-days method and current affairs from May to December 2026, in compact tables. It ends with a click-to-reveal quick quiz. Also known as a cheat sheet or one-liner notes.">
 <style>:root{color-scheme:light}</style>
 <style>
   :root { --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --bg:#fafbfc; --card:#fff; --accent:#2457c5; --trap:#b4232c; --trapbg:#fdf1f1; --tip:#1d7a46; --tipbg:#eef8f2; }
@@ -38,29 +38,325 @@
   summary { cursor:pointer; font-weight:600; }
   details p { margin:6px 0 0; color:var(--tip); font-weight:600; }
   .small { font-size:13px; color:var(--muted); }
+  .qs { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:10px; }
+  .q { border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:8px; background:#fcfdff; }
+  .q h4 { margin:2px 0 4px; font-size:15px; }
+  .q p { margin:3px 0; font-size:14px; }
+  .q .s { color:#24324a; background:#f1f5fc; padding:4px 8px; border-radius:6px; }
+  .q .k { color:var(--tip); font-size:13px; }
+  .b { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:600; padding:1px 8px; border-radius:20px; }
   @media print { body { background:#fff; } section { break-inside:avoid; border-color:#ccc; } details { border:none; padding:0; } details p { display:block; } .plan { display:none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<h1>RRB NTPC – 30 Minute Final Revision</h1>
-<p class="sub">Tere 5 ChatGPT chats ka nichod. Ek baar padh, phir end mein Quick Test de.</p>
+<h1>RRB NTPC Graduate – 1 Ghante ka Final Revision</h1>
+<p class="sub">Exam: 28 December · Game Plan PDF (71 shifts ke PYQ) + tere 5 chats + current affairs, sab ek jagah. Upar se neeche chal, ghadi dekhte hue.</p>
 
 <nav class="plan">
-  <a href="#art"><b>10 min</b> Art &amp; Culture</a>
-  <a href="#env"><b>7 min</b> Environment</a>
-  <a href="#bio"><b>5 min</b> Biology</a>
-  <a href="#hist"><b>2 min</b> Alauddin Khalji</a>
-  <a href="#eco"><b>2 min</b> GST + Orgs</a>
-  <a href="#cal"><b>2 min</b> Calendar</a>
-  <a href="#ca"><b>8 min</b> Current Affairs (May–Dec 2026)</a>
-  <a href="#test"><b>2 min</b> Quick Test</a>
+  <a href="#plan"><b>2</b> Exam strategy</a>
+  <a href="#mrep"><b>12</b> Maths PYQ repeats</a>
+  <a href="#mtrick"><b>5</b> Maths tricks</a>
+  <a href="#series"><b>3</b> Number series</a>
+  <a href="#reason"><b>8</b> Reasoning</a>
+  <a href="#gastatic"><b>5</b> Polity · Computer · Days</a>
+  <a href="#art"><b>6</b> Art &amp; Culture</a>
+  <a href="#env"><b>5</b> Environment</a>
+  <a href="#bio"><b>4</b> Biology</a>
+  <a href="#hist"><b>1</b> Alauddin</a>
+  <a href="#eco"><b>1</b> GST + Orgs</a>
+  <a href="#cal"><b>1</b> Calendar</a>
+  <a href="#ca"><b>6</b> Current Affairs</a>
+  <a href="#test"><b>1</b> Quick Test</a>
 </nav>
+<p class="small">Numbers are minutes. Total = 60 minutes.</p>
+
+<!-- ============ STRATEGY ============ -->
+<section id="plan">
+<h2>0. Exam strategy (Game Plan se) <span class="t">2 min</span></h2>
+<div class="grid">
+<div>
+<table>
+<tr><th>Section</th><th>Qs</th><th>Time</th></tr>
+<tr><td>GA</td><td>40</td><td>20 min (pehle nipta)</td></tr>
+<tr><td>Reasoning</td><td>30</td><td>27 min</td></tr>
+<tr><td>Maths</td><td>30</td><td>33 min</td></tr>
+<tr><td>Check</td><td></td><td>10 min</td></tr>
+</table>
+</div>
+<div>
+<ul>
+<li><b>−1/3</b> per wrong answer. <b>Tukka mat maar</b>, pakka ho tabhi</li>
+<li>22 of 24 shifts had the <b>Group A, B, C average</b> question</li>
+<li>All 48 number series questions came from <b>4 patterns</b></li>
+<li>Most current affairs were <b>2–5 months old</b>, so focus on <b>July–Oct 2026</b></li>
+<li>GA split: current affairs 9–12 · polity 4–6 · science 4–6 · computer, history, geography 3–4 each · economy, dance/books 2–3</li>
+</ul>
+</div>
+</div>
+<div class="tip"><b>Exam ki subah:</b> sirf Number Series aur Important Days dekh. Naya kuch mat padh.</div>
+</section>
+
+<!-- ============ MATHS REPEATS ============ -->
+<section id="mrep">
+<h2>A. Maths – PYQ repeat questions <span class="t">12 min</span></h2>
+<p class="small">The badge shows how many shifts this exact question type came in. Same sawaal, naye number.</p>
+
+<div class="qs">
+<div class="q"><span class="b">22/24 shifts</span><h4>Group ka average</h4>
+<p>A: 78 log, avg ₹136 · B: 22 log, avg ₹383 · C: 34 log, avg ₹457. Sabka average?</p>
+<p class="s">78×136 + 22×383 + 34×457 = 10608 + 8426 + 15538 = 34572 · log = 134 · 34572 ÷ 134 = <b>₹258</b></p>
+<p class="k">Trick: total paisa ÷ total log. Teeno averages jod ke 3 se divide <b>mat</b> karna.</p></div>
+
+<div class="q"><span class="b">13 shifts</span><h4>Do bete aur 10% CI</h4>
+<p>₹1407 do beton me baante. 10% CI. Anil ka 15 saal me = Ashok ka 16 saal me. Ashok ko kitna?</p>
+<p class="s">Zyada saal wala (Ashok) : kam saal wala (Anil) = 10 : 11 · 1407 ÷ 21 = 67 · Ashok = 67×10 = <b>₹670</b></p>
+<p class="k">Trick: 10% ho toh hamesha ÷21. Zyada saal wale ko ×10, kam saal wale ko ×11.</p></div>
+
+<div class="q"><span class="b">12 shifts</span><h4>Dozen me kharida, piece me becha</h4>
+<p>59 dozen ₹520/dozen me kharide, ₹52 per piece beche. Profit %?</p>
+<p class="s">1 dozen bechke = 52×12 = 624 · profit 104 on 520 = <b>20%</b></p>
+<p class="k">Trick: sirf 1 dozen ka hisaab. 59 dozen bhool ja.</p></div>
+
+<div class="q"><span class="b">12 shifts</span><h4>Marked price aur discount</h4>
+<p>MP is 180% above CP. Wants 12% profit. Discount %?</p>
+<p class="s">CP 100 → MP 280, SP 112 · discount 168 on 280 = <b>60%</b></p>
+<p class="k">Trick: CP = 100 maan. Discount % hamesha <b>MP</b> par.</p></div>
+
+<div class="q"><span class="b">11 shifts</span><h4>Do nal bharein, ek khaali kare</h4>
+<p>Nal 1: 4 hr, Nal 2: 38 hr bharta, Nal 3: 38 hr me khaali. 1/4 tanki kitni der me?</p>
+<p class="s">Nal 2 aur 3 cancel · bacha 4 hr wala · 1/4 = <b>1 ghanta</b></p>
+<p class="k">Trick: bharne aur khaali karne ka time same ho toh dono kaat do.</p></div>
+
+<div class="q"><span class="b">9 shifts</span><h4>Typist</h4>
+<p>2 page = 40 min. 91 page?</p>
+<p class="s">1 page = 20 min · 91×20 = <b>1820 min</b></p>
+<p class="k">Trick: pehle 1 ka nikalo, phir guna.</p></div>
+
+<div class="q"><span class="b">8 shifts</span><h4>Khana kitne din chalega</h4>
+<p>100 aadmi, 26 din ka khana. 50 chale gaye. Ab?</p>
+<p class="s">100×26 = 2600 ÷ 50 = <b>52 din</b></p>
+<p class="k">Trick: aadmi aadhe toh din double.</p></div>
+
+<div class="q"><span class="b">8 shifts</span><h4>Beimaan dukandaar</h4>
+<p>Says 60% loss, but earns 90% profit with a false weight. How much for "1 kg"?</p>
+<p class="s">1000 × (100−60) ÷ (100+90) = 1000×40÷190 = <b>210.5 g</b></p>
+<p class="k">Formula: 1000 × (100 − loss) ÷ (100 + profit)</p></div>
+
+<div class="q"><span class="b">7 shifts</span><h4>SI me paisa 5 guna</h4>
+<p>SI par 5 saal me 5 guna. Rate?</p>
+<p class="s">(5−1)×100 ÷ 5 = <b>80%</b></p>
+<p class="k">Formula: Rate = (guna − 1) × 100 ÷ saal</p></div>
+
+<div class="q"><span class="b">7 shifts</span><h4>P → Q → R chain</h4>
+<p>P sold to Q at 50% profit, Q to R at 60% loss. R paid ₹3234. P's cost?</p>
+<p class="s">100 → 150 → 60 · 3234 ÷ 60 × 100 = <b>₹5390</b></p>
+<p class="k">Trick: shuru me 100 maan, aakhir tak chal, phir asli number se mila.</p></div>
+
+<div class="q"><span class="b">7 shifts</span><h4>4 se divisible</h4>
+<p>816A0408 is divisible by 4. Largest A?</p>
+<p class="s">Last 2 digits 08 are divisible by 4, so A can be anything = <b>9</b></p>
+<p class="k">4 → last 2 digits · 8 → last 3 · 3 and 9 → sum of digits · 11 → (odd places − even places) = 0 or 11</p></div>
+
+<div class="q"><span class="b">6 shifts</span><h4>620 wala number</h4>
+<p>20% of a number is 210 more than 20% of 620. Number?</p>
+<p class="s">20% of difference = 210 → difference = 1050 · 620 + 1050 = <b>1670</b></p>
+<p class="k">Trick: 20% → ×5 · 25% → ×4 · 10% → ×10</p></div>
+
+<div class="q"><span class="b">6 shifts</span><h4>Population growth</h4>
+<p>2,90,000, then +10%, then +20%. After 2 years?</p>
+<p class="s">2,90,000 × 1.1 × 1.2 = <b>3,82,800</b></p>
+<p class="k">Trick: 10 + 20 ≠ 30%. It's 10 + 20 + (10×20/100) = 32%.</p></div>
+
+<div class="q"><span class="b">6 shifts</span><h4>Marks aur percent</h4>
+<p>572 marks were 30 less than 28% of max. Friend got 473. Friend's %?</p>
+<p class="s">28% = 602 → max = 2150 · 473 ÷ 2150 = <b>22%</b></p>
+<p class="k">Trick: "kam the" → jodo · "zyada the" → ghatao</p></div>
+
+<div class="q"><span class="b">6 shifts</span><h4>SI me kitne saal</h4>
+<p>₹6000 at 6% SI. ₹1080 interest in how many years?</p>
+<p class="s">1 saal = 360 · 1080 ÷ 360 = <b>3 saal</b></p>
+<p class="k">Trick: SI is the same every year. Find 1 year, then divide.</p></div>
+
+<div class="q"><span class="b">4 shifts</span><h4>Mean, Median, Mode</h4>
+<p>Median is 61.54 less than mode. Median − mean = ?</p>
+<p class="s">Mode = 3 Median − 2 Mean → Mode − Median = 2 (Median − Mean) → <b>30.77</b></p>
+<p class="k">Trick: mode − median diya ho toh aadha kar do.</p></div>
+</div>
+</section>
+
+<!-- ============ MATHS TRICKS ============ -->
+<section id="mtrick">
+<h2>B. Maths – formulas &amp; tricks (solved) <span class="t">5 min</span></h2>
+<div class="grid">
+<div>
+<h3>Percent ↔ fraction (ratta maar)</h3>
+<table>
+<tr><td>50% = 1/2</td><td>33⅓% = 1/3</td><td>25% = 1/4</td></tr>
+<tr><td>20% = 1/5</td><td>16⅔% = 1/6</td><td>14²⁄₇% = 1/7</td></tr>
+<tr><td>12½% = 1/8</td><td>11¹⁄₉% = 1/9</td><td>10% = 1/10</td></tr>
+<tr><td>9¹⁄₁₁% = 1/11</td><td>8⅓% = 1/12</td><td>6¼% = 1/16</td></tr>
+</table>
+
+<h3>Must-know formulas</h3>
+<ul>
+<li><b>Successive %:</b> a + b + ab/100 (use − for a decrease)</li>
+<li><b>Price up r%, cut use by:</b> r ÷ (100 + r) × 100</li>
+<li><b>Profit %</b> = profit ÷ CP × 100 · <b>Discount %</b> = discount ÷ MP × 100</li>
+<li><b>SI</b> = P × R × T ÷ 100 · <b>CI 2 yrs %</b> = 2r + r²/100</li>
+<li><b>CI − SI (2 yrs)</b> = P × (r/100)²</li>
+<li><b>km/h → m/s</b>: × 5/18 · <b>m/s → km/h</b>: × 18/5</li>
+<li><b>Train</b>: time = (train + platform length) ÷ speed. Pole/man = train length only</li>
+<li><b>Avg speed (same distance)</b> = 2xy ÷ (x + y)</li>
+<li><b>Time &amp; work</b>: take LCM as total work, find per-day work</li>
+<li><b>Average of n consecutive numbers</b> = (first + last) ÷ 2</li>
+<li>Circle area πr², circumference 2πr · Cube 6a², a³ · Cylinder πr²h</li>
+</ul>
+</div>
+<div>
+<h3>Solved examples</h3>
+<div class="q"><h4>Train + platform</h4>
+<p>200 m train, 72 km/h, crosses a 300 m platform. Time?</p>
+<p class="s">72 × 5/18 = 20 m/s · (200 + 300) ÷ 20 = <b>25 sec</b></p></div>
+<div class="q"><h4>Time &amp; work (LCM)</h4>
+<p>A: 12 days, B: 18 days. Together?</p>
+<p class="s">LCM 36 · A = 3/day, B = 2/day · 36 ÷ 5 = <b>7.2 days</b></p></div>
+<div class="q"><h4>CI vs SI</h4>
+<p>₹10,000 at 10% for 2 years. CI − SI?</p>
+<p class="s">10000 × (10/100)² = <b>₹100</b> · (CI = 21% = ₹2100)</p></div>
+<div class="q"><h4>Successive change</h4>
+<p>Price +20%, then −10%. Net?</p>
+<p class="s">20 − 10 − (20×10/100) = <b>+8%</b></p></div>
+<div class="q"><h4>Average speed</h4>
+<p>Goes at 40 km/h, returns at 60 km/h. Average?</p>
+<p class="s">2×40×60 ÷ 100 = <b>48 km/h</b> (not 50!)</p></div>
+<div class="q"><h4>Expense same rakhna</h4>
+<p>Sugar price +25%. Cut consumption by?</p>
+<p class="s">25 ÷ 125 × 100 = <b>20%</b></p></div>
+</div>
+</div>
+</section>
+
+<!-- ============ NUMBER SERIES ============ -->
+<section id="series">
+<h2>C. Number Series ka raaz <span class="t">3 min</span></h2>
+<p>2 questions every shift. <b>All 48</b> came from these 4 gap patterns. Write the gaps first, then match.</p>
+<table>
+<tr><th>Pattern</th><th>Times</th><th>Example</th></tr>
+<tr><td><b>P</b>rime gap 2, 3, 5, 7, 11</td><td>19</td><td>89, 87, 84, 79, 72, <b>61</b> (−11)</td></tr>
+<tr><td><b>S</b>quare gap 1, 4, 9, 16, 25</td><td>14</td><td>23, 24, 28, 37, 53, <b>78</b> (+25)</td></tr>
+<tr><td><b>B</b>arabar badhta gap 7, 14, 21, 28</td><td>12</td><td>3, 10, 24, 45, 73, <b>108</b> (+35)</td></tr>
+<tr><td><b>C</b>ube gap 1, 8, 27, 64, 125</td><td>3</td><td>19, 20, 28, 55, 119, <b>244</b> (+125)</td></tr>
+</table>
+<div class="tip"><b>P-S-B-C:</b> Papa Sabse Bade Cool. The gaps can also run in reverse (125, 64, 27…).</div>
+</section>
+
+<!-- ============ REASONING ============ -->
+<section id="reason">
+<h2>D. Reasoning – fixed question types <span class="t">8 min</span></h2>
+<div class="qs">
+<div class="q"><span class="b">2 per shift</span><h4>Word coding</h4>
+<p>CARD = 4628, NEAT = 3574. A = ?</p>
+<p class="s">Common letter A ↔ common digit 4 → <b>4</b></p>
+<p class="k">Order doesn't match. Just match common to common.</p></div>
+
+<div class="q"><span class="b">2 per shift</span><h4>Syllogism</h4>
+<p>All banana are apple. All apple are grapes. Some grapes are orange. I: All grapes are banana. II: All orange are apple.</p>
+<p class="s">banana ⊂ apple ⊂ grapes · I wrong, II wrong → <b>Neither</b></p>
+<p class="k">"Saare aam fal hain" ka ulta "saare fal aam hain" nahi hota.</p></div>
+
+<div class="q"><span class="b">2 per shift</span><h4>Odd one out</h4>
+<p>UWR, SUP, KMG, EGB</p>
+<p class="s">Others are +2, −5. KMG is +2, −6 → <b>KMG</b></p>
+<p class="k">A=1 … Z=26. <b>EJOTY</b> = 5, 10, 15, 20, 25</p></div>
+
+<div class="q"><span class="b">1 per shift</span><h4>Data sufficiency</h4>
+<p>5 people's marks; who is 2nd highest? Statements mention only 4 of them.</p>
+<p class="s">Kavita never appears → <b>even both together are not enough</b></p>
+<p class="k">First check: is everyone mentioned? Someone missing is the trap.</p></div>
+
+<div class="q"><span class="b">1–3 per shift</span><h4>Circular seating</h4>
+<p class="s">Facing the centre: <b>right = anticlockwise</b>, left = clockwise. Facing outside: the opposite.</p>
+<p class="k">Draw the circle, place the person with the most clues first.</p></div>
+
+<div class="q"><span class="b">1–3 per shift</span><h4>Symbol series</h4>
+<p>Count numbers with a symbol just before and just after.</p>
+<p class="s">Look for the shape symbol–number–symbol, e.g. © <b>3</b> @</p>
+<p class="k">"Preceded by" = just before · "followed by" = just after</p></div>
+
+<div class="q"><span class="b">Almost every shift</span><h4>Blood relation code</h4>
+<p>A@B: A is B's son · A#B: sister · A+B: wife · A%B: father. E + R @ D % N # B, so E is B's?</p>
+<p class="s">E is R's wife · R is D's son · N (B's sister) is D's child → R is B's brother → <b>brother's wife</b></p>
+<p class="k">Break into pairs, write each in Hindi, then join.</p></div>
+
+<div class="q"><span class="b">20/24 shifts</span><h4>Direction</h4>
+<p>25 S, left 17, left 28, left 20, left 3. Way back to start?</p>
+<p class="s">Vertical: 25 + 3 down, 28 up = 0 · Horizontal: 17 E, 20 W = 3 W → go <b>3 km East</b></p>
+<p class="k">From S, left = E · E → N · N → W · W → S. Right turns go the other way.</p></div>
+
+<div class="q"><span class="b">17 shifts</span><h4>Sign interchange</h4>
+<p>+ ↔ −, × ↔ ÷: 156 × 12 − 13 ÷ 8 + 71</p>
+<p class="s">156 ÷ 12 + 13 × 8 − 71 = 13 + 104 − 71 = <b>46</b></p>
+<p class="k">Write the new expression first. Then ÷ ×, then + −.</p></div>
+
+<div class="q"><span class="b">14 shifts</span><h4>Digit operations</h4>
+<p>21673458: odd digit +1, even digit −1. Largest × smallest?</p>
+<p class="s">New: 12584367 → 8 × 1 = <b>8</b></p>
+<p class="k">Product = guna · sum = jod · difference = ghatana</p></div>
+</div>
+</section>
+
+<!-- ============ GA STATIC ============ -->
+<section id="gastatic">
+<h2>E. Polity · Computer · Important Days <span class="t">5 min</span></h2>
+<div class="grid">
+<div>
+<h3>Polity must-know</h3>
+<table>
+<tr><td>Art 14</td><td>Equality</td><td>Art 17</td><td>Untouchability abolished</td></tr>
+<tr><td>Art 21A</td><td>Free education 6–14</td><td>Art 32</td><td>Right to approach SC</td></tr>
+<tr><td>Art 44</td><td>Uniform Civil Code</td><td>Art 51A</td><td>Fundamental duties</td></tr>
+<tr><td>Art 280</td><td>Finance Commission</td><td>Art 324</td><td>Election Commission</td></tr>
+<tr><td>Art 352</td><td>National Emergency</td><td>Art 356</td><td>President's Rule</td></tr>
+<tr><td>Art 368</td><td>Amendment</td><td>Art 279A</td><td>GST Council</td></tr>
+<tr><td>73rd</td><td>Panchayat</td><td>74th</td><td>Nagarpalika</td></tr>
+<tr><td>97th</td><td>Co-op societies</td><td>101st</td><td>GST</td></tr>
+<tr><td>103rd</td><td>EWS 10%</td><td>107th (2026)</td><td>Delimitation for women's reservation</td></tr>
+</table>
+
+<h3>Computer shortcuts (came in papers)</h3>
+<table>
+<tr><td>Ctrl+A / C / V</td><td>Select all / Copy / Paste</td></tr>
+<tr><td>Ctrl+S / F</td><td>Save / Find</td></tr>
+<tr><td>Ctrl+Z / Y</td><td>Undo / Redo</td></tr>
+<tr><td>Ctrl+Tab</td><td>Next browser tab</td></tr>
+<tr><td>Alt+Tab / Alt+F4</td><td>Switch app / Close window</td></tr>
+<tr><td>Alt+Enter</td><td>Properties</td></tr>
+<tr><td>Alt+Space</td><td>System menu</td></tr>
+<tr><td><b>Ctrl+Shift+Esc</b></td><td><b>Task Manager</b></td></tr>
+</table>
+</div>
+<div>
+<h3>Important Days – date ke number se yaad kar</h3>
+<table>
+<tr><td>22</td><td>Water (Mar) · Earth (Apr) · Biodiversity (May)<br><span class="small">"Pehle paani, phir dharti, phir jeev"</span></td></tr>
+<tr><td>23</td><td>Netaji (Jan) · Shaheed (Mar) · Space (Aug) · Kisan (Dec)<br><span class="small">"Netaji aur Bhagat Singh ne chand se kisan ko dekha"</span></td></tr>
+<tr><td>23→26 Jan</td><td>Bose · Girl Child (24) · Voters (25) · Republic (26)</td></tr>
+<tr><td>11</td><td>Technology (May) · Population (July) · Girl Child, world (Oct) · Education (Nov)</td></tr>
+<tr><td>15</td><td>Army (Jan) · Engineers (Sept) · Rural Women (Oct) · Birsa Munda (Nov)</td></tr>
+<tr><td>16</td><td>Ozone (Sept) · Food (Oct) · Vijay Diwas (Dec)<br><span class="small">"Saans li, khaya, jeet gaya"</span></td></tr>
+<tr><td>29</td><td>Statistics (June) · Tiger (July) · Sports (Aug)</td></tr>
+<tr><td>Forces</td><td>Army 15 Jan · Air Force 8 Oct · Navy 4 Dec · Women's Day 8 Mar</td></tr>
+<tr><td>Env</td><td>Wetlands 2 Feb · Wildlife 3 Mar · Environment 5 June</td></tr>
+</table>
+</div>
+</div>
+</section>
 
 <!-- ============ ART & CULTURE ============ -->
 <section id="art">
-<h2>1. Art &amp; Culture <span class="t">10 min</span></h2>
+<h2>1. Art &amp; Culture <span class="t">6 min</span></h2>
 
 <div class="grid">
 <div>
@@ -207,7 +503,7 @@
 
 <!-- ============ ENVIRONMENT ============ -->
 <section id="env">
-<h2>2. Environment &amp; Biodiversity <span class="t">7 min</span></h2>
+<h2>2. Environment &amp; Biodiversity <span class="t">5 min</span></h2>
 
 <div class="grid">
 <div>
@@ -290,7 +586,7 @@ Days: Wetlands 2 Feb · Wildlife 3 Mar · Earth 22 Apr · Biodiversity 22 May ·
 
 <!-- ============ BIOLOGY ============ -->
 <section id="bio">
-<h2>3. Biology <span class="t">5 min</span></h2>
+<h2>3. Biology <span class="t">4 min</span></h2>
 <div class="grid">
 <div>
 <h3>Vitamins</h3>
@@ -336,7 +632,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ HISTORY ============ -->
 <section id="hist">
-<h2>4. Alauddin Khalji (1296–1316) <span class="t">2 min</span></h2>
+<h2>4. Alauddin Khalji (1296–1316) <span class="t">1 min</span></h2>
 <ul>
 <li>Real name <b>Ali Gurshasp</b> · Khalji dynasty founder = Jalaluddin (1290) · Court poet = Amir Khusrau</li>
 <li><b>Market control</b> (to feed a big army cheaply): Diwan-i-Riyasat (market dept), Shahna-i-Mandi (superintendent), Barid-i-Mandi (intelligence), Munhiyan (spies)</li>
@@ -349,7 +645,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ ECONOMY ============ -->
 <section id="eco">
-<h2>5. GST + Organisations <span class="t">2 min</span></h2>
+<h2>5. GST + Organisations <span class="t">1 min</span></h2>
 <div class="grid">
 <div>
 <ul>
@@ -376,7 +672,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ CALENDAR ============ -->
 <section id="cal">
-<h2>6. Calendar – Odd Days Method <span class="t">2 min</span></h2>
+<h2>6. Calendar – Odd Days Method <span class="t">1 min</span></h2>
 <div class="grid">
 <div>
 <ol class="steps">
@@ -402,7 +698,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ CURRENT AFFAIRS ============ -->
 <section id="ca">
-<h2>7. Current Affairs – May to Dec 2026 <span class="t">8 min</span></h2>
+<h2>7. Current Affairs – May to Dec 2026 <span class="t">6 min</span></h2>
 
 <div class="grid">
 <div>
@@ -527,7 +823,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ QUICK TEST ============ -->
 <section id="test">
-<h2>Quick Test – click to see answer <span class="t">2 min</span></h2>
+<h2>Quick Test – click to see answer <span class="t">1 min</span></h2>
 <details><summary>1. Tribhanga posture belongs to which dance?</summary><p>Odissi</p></details>
 <details><summary>2. Who commissioned Humayun's Tomb?</summary><p>Haji Begum</p></details>
 <details><summary>3. Sattriya dance is from?</summary><p>Assam</p></details>
@@ -550,6 +846,14 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 <details><summary>20. Nobel Peace Prize 2026?</summary><p>Navi Pillay (South Africa)</p></details>
 <details><summary>21. Who is India's 29th Chief of the Air Staff?</summary><p>Ashutosh Dixit</p></details>
 <details><summary>22. Who won the FIFA World Cup 2026?</summary><p>Spain (beat Argentina 1–0)</p></details>
+<details><summary>23. Series: 20, 22, 25, 30, 37, ?</summary><p>48 (prime gaps 2, 3, 5, 7, 11)</p></details>
+<details><summary>24. Bought at ₹600/dozen, sold at ₹60/piece. Profit %?</summary><p>20% (12×60 = 720 on 600)</p></details>
+<details><summary>25. SI doubles money in 16 years. Rate?</summary><p>6.25% ((2−1)×100 ÷ 16)</p></details>
+<details><summary>26. BELI = 6315, EVIL = 9653. Code for V?</summary><p>9</p></details>
+<details><summary>27. 80 people, food for 30 days. 20 leave. Now?</summary><p>40 days (2400 ÷ 60)</p></details>
+<details><summary>28. Shortcut to open Task Manager?</summary><p>Ctrl + Shift + Esc</p></details>
+<details><summary>29. National Girl Child Day and Voters' Day?</summary><p>24 January and 25 January</p></details>
+<details><summary>30. Indian Navy Day?</summary><p>4 December</p></details>
 </section>
 
 <p class="small">All the best for Monday, bhai. 💪</p>
