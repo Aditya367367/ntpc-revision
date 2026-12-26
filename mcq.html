@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RRB NTPC – MCQ Practice</title>
+<style>
+  :root { color-scheme:light; --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --bg:#f6f7f9; --card:#fff; --accent:#2457c5; --ok:#1d7a46; --okbg:#e8f6ee; --bad:#b4232c; --badbg:#fdecec; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; font:16px/1.5 "Segoe UI","Nirmala UI",system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:860px; margin:0 auto; padding:16px 14px 80px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 12px; font-size:14px; }
+  .sub a { color:var(--accent); }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px; }
+  .tabs button { font:inherit; font-size:14px; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:20px; padding:8px 12px; cursor:pointer; min-height:40px; }
+  .tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; border-bottom:1px solid var(--line); margin-bottom:12px; }
+  .score { font-weight:700; font-size:15px; }
+  .score span { font-weight:400; color:var(--muted); font-size:13px; }
+  .bar button { font:inherit; font-size:14px; margin-left:auto; border:1px solid var(--line); background:var(--card); border-radius:8px; padding:8px 12px; cursor:pointer; min-height:40px; }
+  .q { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:10px; }
+  .q .t { font-size:12px; color:var(--accent); font-weight:600; }
+  .q p { margin:2px 0 8px; font-weight:600; }
+  .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:6px; }
+  .opts button { font:inherit; font-size:15px; text-align:left; border:1px solid var(--line); background:#fafbfc; border-radius:8px; padding:9px 11px; cursor:pointer; min-height:44px; color:var(--ink); }
+  .opts button:hover:not(:disabled) { border-color:var(--accent); }
+  .opts button:focus-visible, .tabs button:focus-visible, .bar button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .opts button.ok { background:var(--okbg); border-color:var(--ok); color:var(--ok); font-weight:600; }
+  .opts button.bad { background:var(--badbg); border-color:var(--bad); color:var(--bad); }
+  .opts button:disabled { cursor:default; }
+  .ex { margin-top:8px; font-size:14px; color:var(--muted); display:none; }
+  .q.done .ex { display:block; }
+  .skip { font:inherit; font-size:13px; background:none; border:none; color:var(--muted); text-decoration:underline; cursor:pointer; margin-top:6px; padding:4px 0; }
+  .q.done .skip { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>RRB NTPC – MCQ Practice</h1>
+<p class="sub">Har topic ke MCQ. Option dabao, turant sahi/galat dikhega. Score exam jaisa: sahi +1, galat −1/3. Pakka na pata ho toh "Skip" karo, tukka mat maar. · <a href="./">← Revision sheet</a></p>
+
+<div class="tabs" id="tabs"></div>
+<div class="bar">
+  <div class="score" id="score">Score: 0</div>
+  <button id="reset" type="button">Reset</button>
+</div>
+<div id="list"></div>
+</div>
+
+<script>
+{
+// Format: [question, correct answer, wrong1, wrong2, wrong3, explanation]
+const D = {
+"Maths": [
+["Group A: 40 log, average ₹100. Group B: 60 log, average ₹150. Sabka average?","₹130","₹125","₹135","₹120","4000 + 9000 = 13000 ÷ 100 = 130"],
+["₹1890 do beton me baante, 10% CI. Ek ka 12 saal me = doosre ka 13 saal me. 13 saal wale ko kitna mila?","₹900","₹990","₹945","₹850","10% → ÷21. 1890 ÷ 21 = 90. Zyada saal wala ×10 = 900"],
+["20 dozen ₹480/dozen me kharide, ₹50 per piece beche. Profit %?","25%","20%","30%","15%","1 dozen: 12 × 50 = 600 on 480 → 120/480 = 25%"],
+["MP is 150% above CP. Wants 25% profit. Discount %?","50%","40%","45%","60%","CP 100 → MP 250, SP 125 → 125/250 = 50%"],
+["Pipe A fills in 6 h, B fills in 20 h, C empties in 20 h. Half tank kitne time me?","3 hours","6 hours","4 hours","2 hours","B and C cancel. Only A: full 6 h, half = 3 h"],
+["SI par paisa 8 saal me double. Rate?","12.5%","10%","8%","15%","(2 − 1) × 100 ÷ 8 = 12.5%"],
+["7A5 is divisible by 9. A = ?","6","3","9","4","7 + A + 5 = 18 → A = 6"],
+["150 m train at 54 km/h crosses a pole in?","10 sec","12 sec","15 sec","9 sec","54 × 5/18 = 15 m/s · 150 ÷ 15 = 10"],
+["A: 10 days, B: 15 days. Together?","6 days","5 days","8 days","7.5 days","LCM 30 · 3 + 2 = 5 per day · 30 ÷ 5 = 6"],
+["Price +25%, then −20%. Net change?","No change","5% increase","5% decrease","2% decrease","25 − 20 − (25×20/100) = 0"],
+["Mode − Median = 24. Median − Mean = ?","12","24","8","48","Mode − Median = 2 (Median − Mean)"],
+["Goes at 30 km/h, returns at 60 km/h. Average speed?","40 km/h","45 km/h","42 km/h","50 km/h","2 × 30 × 60 ÷ 90 = 40"],
+["Says 20% loss, gives 800 g for 1 kg. Actual profit/loss?","No profit, no loss","20% profit","4% loss","25% profit","1000 × (100 − 20) ÷ (100 + p) = 800 → p = 0"],
+["Population 50,000 grows 10% then 10%. After 2 years?","60,500","60,000","61,000","55,000","50,000 × 1.1 × 1.1 = 60,500"]
+],
+"Reasoning": [
+["Series: 4, 6, 9, 14, 21, ?","32","30","33","28","Prime gaps 2, 3, 5, 7 → next 11"],
+["Series: 5, 6, 10, 19, 35, ?","60","51","56","62","Square gaps 1, 4, 9, 16 → next 25"],
+["Series: 2, 9, 23, 44, 72, ?","107","100","105","110","Gaps 7, 14, 21, 28 → next 35"],
+["Series: 3, 4, 12, 39, 103, ?","228","218","203","225","Cube gaps 1, 8, 27, 64 → next 125"],
+["DRUM = 4751, MASK = 1863. Code for M?","1","7","5","8","Common letter M ↔ common digit 1"],
+["Walks 10 km North, turns right 6 km, turns right 10 km. Where from start?","6 km East","6 km West","10 km North","16 km East","North 10 and South 10 cancel; 6 km East remains"],
+["If + ↔ × and − ↔ ÷: 8 + 5 − 10 × 3 = ?","7","13","43","9","8 × 5 ÷ 10 + 3 = 4 + 3 = 7"],
+["Odd one out: BDG, FHK, MOR, TVZ","TVZ","BDG","FHK","MOR","Others are +2, +3. TVZ is +2, +4"],
+["A is B's brother. B is C's mother. How is A related to C?","Maternal uncle","Father","Brother","Grandfather","Mother's brother = mama"],
+["All pens are books. Some books are bags. I: Some pens are bags. II: All books are pens.","Neither I nor II","Only I","Only II","Both","Pens-bags link is not certain; reverse of 'all' is not true"],
+["1 Jan 2026 was Thursday. 1 Jan 2027 will be?","Friday","Thursday","Saturday","Wednesday","2026 is not a leap year → 1 odd day"],
+["Facing centre in a circle, 'to the right' means?","Anticlockwise","Clockwise","Opposite","Adjacent left","Facing centre: right = anticlockwise"],
+["+1 to odd digits, −1 to even digits of 538274. Sum of new digits?","29","27","31","30","3 odd (+3) and 3 even (−3), so sum stays 29"]
+],
+"Art & Culture": [
+["Tribhanga posture belongs to?","Odissi","Kathak","Manipuri","Kuchipudi",""],
+["Sattriya dance is from?","Assam","Manipur","Odisha","Kerala","Linked to Sankardeva"],
+["Warli painting is from?","Maharashtra","Bihar","Gujarat","Rajasthan",""],
+["Humayun's Tomb was commissioned by?","Haji Begum","Humayun","Akbar","Nur Jahan","Common trap"],
+["Who wrote Mudrarakshasa?","Vishakhadatta","Kalidasa","Banabhatta","Shudraka",""],
+["Bismillah Khan is linked with?","Shehnai","Sitar","Sarod","Santoor",""],
+["Brihadeeswara Temple was built by?","Rajaraja Chola I","Rajendra Chola","Narasimhavarman","Krishnadeva Raya",""],
+["Silappadikaram was written by?","Ilango Adigal","Tiruvalluvar","Sattanar","Tolkappiyar","Story of Kannagi and Kovalan"],
+["Cheraw (bamboo dance) is from?","Mizoram","Tripura","Manipur","Nagaland",""],
+["Vesara temple style example?","Pattadakal","Khajuraho","Brihadeeswara","Konark","Mix of Nagara and Dravida"],
+["Ramcharitmanas is written in?","Awadhi","Braj","Sanskrit","Maithili",""],
+["Oldest Veda?","Rigveda","Samaveda","Yajurveda","Atharvaveda",""]
+],
+"Environment": [
+["World's only floating national park?","Keibul Lamjao","Kaziranga","Sundarbans","Dachigam","On Loktak Lake, Manipur"],
+["India's first Biosphere Reserve?","Nilgiri","Nanda Devi","Sundarbans","Pachmarhi","1986"],
+["State with the most Ramsar sites?","Tamil Nadu","Uttar Pradesh","Kerala","Odisha",""],
+["10% law of energy transfer was given by?","Lindeman","Elton","Haeckel","Darwin",""],
+["Which ecological pyramid is always upright?","Energy","Biomass","Numbers","All three",""],
+["Ramsar Convention was signed in?","1971","1972","1982","1992","Ramsar, Iran"],
+["Project Tiger was launched in?","1973","1972","1980","1991",""],
+["NDMA is chaired by?","Prime Minister","President","Home Minister","Cabinet Secretary",""],
+["Gir National Park is famous for?","Asiatic lion","One-horned rhino","Snow leopard","Hangul",""],
+["Which is ex-situ conservation?","Zoo","National Park","Biosphere Reserve","Wildlife Sanctuary",""],
+["Montreal Protocol is about?","Ozone layer","Wetlands","Climate change","Hazardous waste","1987"],
+["How many biodiversity hotspots are in India?","4","3","5","2","Himalaya, Indo-Burma, W. Ghats, Sundaland"]
+],
+"Biology": [
+["Vitamin B3 deficiency causes?","Pellagra","Beriberi","Scurvy","Rickets",""],
+["Scurvy is caused by lack of?","Vitamin C","Vitamin A","Vitamin D","Vitamin K",""],
+["Malaria is caused by?","Plasmodium","Virus","Bacteria","Fungus","Spread by female Anopheles"],
+["Largest gland in the human body?","Liver","Pancreas","Thyroid","Pituitary",""],
+["Smallest bone?","Stapes","Femur","Ulna","Radius","In the ear"],
+["Which part of the brain controls balance?","Cerebellum","Cerebrum","Medulla","Hypothalamus",""],
+["Which hormone lowers blood sugar?","Insulin","Glucagon","Adrenaline","Thyroxine",""],
+["Universal blood donor?","O negative","AB positive","A positive","B negative",""],
+["Functional unit of the kidney?","Nephron","Neuron","Alveoli","Villi",""],
+["Dengue is spread by?","Aedes mosquito","Female Anopheles","Culex","Sandfly",""]
+],
+"Physics & Chemistry": [
+["SI unit of power?","Watt","Joule","Newton","Pascal",""],
+["Myopia is corrected with?","Concave lens","Convex lens","Bifocal lens","Cylindrical lens",""],
+["Chemical formula of baking soda?","NaHCO₃","Na₂CO₃","NaCl","NaOH",""],
+["Acid in an ant sting?","Formic acid","Citric acid","Lactic acid","Acetic acid",""],
+["Only metal that is liquid at room temperature?","Mercury","Bromine","Sodium","Gallium",""],
+["Brass is an alloy of?","Copper + Zinc","Copper + Tin","Iron + Carbon","Tin + Lead",""],
+["The sky looks blue because of?","Scattering","Reflection","Refraction","Dispersion",""],
+["Lactometer measures?","Purity of milk","Humidity","Air pressure","Density of sea water",""],
+["Frequency of household AC supply in India?","50 Hz","60 Hz","100 Hz","220 Hz","220 V, 50 Hz"],
+["Galvanisation is coating iron with?","Zinc","Tin","Chromium","Copper",""]
+],
+"Geography": [
+["Tropic of Cancer passes through how many states?","8","7","9","6",""],
+["Which river flows west through a rift valley?","Narmada","Godavari","Krishna","Mahanadi",""],
+["Ozone layer is in the?","Stratosphere","Troposphere","Mesosphere","Thermosphere",""],
+["Hottest planet?","Venus","Mercury","Mars","Jupiter",""],
+["India's standard meridian?","82.5° E","80° E","85.5° E","88° E",""],
+["Black soil is best for?","Cotton","Tea","Rice","Wheat","Also called regur"],
+["India's longest land border is with?","Bangladesh","China","Pakistan","Nepal",""],
+["Wettest place in India?","Mawsynram","Cherrapunji","Shillong","Agumbe",""],
+["Largest ocean?","Pacific","Atlantic","Indian","Arctic",""],
+["Hirakud dam is on which river?","Mahanadi","Godavari","Narmada","Sutlej",""]
+],
+"Polity": [
+["Which Article did Ambedkar call the heart and soul of the Constitution?","Article 32","Article 21","Article 14","Article 19",""],
+["Fundamental Duties were borrowed from?","USSR","USA","Ireland","UK",""],
+["Which amendment lowered the voting age to 18?","61st","42nd","44th","52nd","1989"],
+["Minimum age for a Rajya Sabha member?","30","25","35","21",""],
+["National Emergency is under?","Article 352","Article 356","Article 360","Article 368",""],
+["Basic structure doctrine came from?","Kesavananda Bharati case","Golaknath case","Minerva Mills case","Maneka Gandhi case","1973"],
+["Chairman of the Drafting Committee?","B.R. Ambedkar","Rajendra Prasad","Nehru","Sachchidananda Sinha",""],
+["Which amendment added 'socialist' and 'secular'?","42nd","44th","1st","86th","1976"],
+["Money Bill is defined in?","Article 110","Article 112","Article 108","Article 123",""],
+["DPSP were borrowed from?","Ireland","USA","Canada","Australia",""],
+["Constitution came into force on?","26 January 1950","26 November 1949","15 August 1947","9 December 1946",""]
+],
+"History": [
+["Buddha gave his first sermon at?","Sarnath","Bodh Gaya","Kushinagar","Lumbini",""],
+["First Governor-General of India?","William Bentinck","Warren Hastings","Canning","Cornwallis","Hastings was GG of Bengal"],
+["Battle of Khanwa (1527) was between Babur and?","Rana Sanga","Ibrahim Lodi","Hemu","Sher Shah",""],
+["Gandhi's first satyagraha in India?","Champaran","Kheda","Ahmedabad","Dandi","1917"],
+["Jallianwala Bagh massacre happened in?","1919","1917","1920","1922",""],
+["INC was founded by?","A.O. Hume","Dadabhai Naoroji","W.C. Bonnerjee","Surendranath Banerjee","1885"],
+["Quit India Movement began in?","1942","1940","1930","1946",""],
+["First dynasty of the Delhi Sultanate?","Slave (Mamluk)","Khalji","Tughlaq","Lodi",""],
+["Under Alauddin Khalji, 'Dagh' meant?","Branding of horses","Soldier's description","Market officer","Land tax",""],
+["Who called Samudragupta the 'Napoleon of India'?","V.A. Smith","James Prinsep","Harisena","Fa-Hien",""],
+["Doctrine of Lapse was introduced by?","Dalhousie","Wellesley","Curzon","Ripon",""]
+],
+"Economy": [
+["RBI was established in?","1935","1949","1947","1969","Nationalised in 1949"],
+["RBI's inflation target?","4% (±2%)","2% (±1%)","5% (±1%)","6% (±2%)",""],
+["NITI Aayog was set up on?","1 January 2015","1 April 2014","15 August 2015","26 January 2016",""],
+["Chairman of the 16th Finance Commission?","Arvind Panagariya","N.K. Singh","Raghuram Rajan","Urjit Patel",""],
+["GST was introduced by which amendment?","101st","100th","103rd","99th",""],
+["Repo rate after the December 2026 MPC?","6%","5.5%","6.5%","5.25%","Hiked by 50 bps"],
+["Father of the White Revolution?","Verghese Kurien","M.S. Swaminathan","Norman Borlaug","C. Subramaniam",""],
+["How many banks were nationalised in 1969?","14","6","20","10",""],
+["WPI is released by?","Office of the Economic Adviser (DPIIT)","NSO","RBI","NITI Aayog",""],
+["PM-KISAN gives farmers how much a year?","₹6,000","₹5,000","₹10,000","₹12,000",""]
+],
+"Computer": [
+["Which memory is volatile?","RAM","ROM","Hard disk","EPROM",""],
+["Which protocol sends email?","SMTP","POP3","FTP","HTTP",""],
+["World Wide Web was invented by?","Tim Berners-Lee","Bill Gates","Vint Cerf","Charles Babbage",""],
+["Decimal 25 in binary?","11001","10101","11010","10011",""],
+["1 KB = ?","1024 bytes","1000 bytes","1024 bits","512 bytes",""],
+["MICR is used for?","Reading cheques","Exam answer sheets","Barcodes","Scanning photos",""],
+["Shortcut to open Task Manager?","Ctrl + Shift + Esc","Ctrl + Alt + Tab","Alt + F4","Ctrl + Esc",""],
+["Father of the computer?","Charles Babbage","Alan Turing","John von Neumann","Ada Lovelace",""],
+["CPU consists of?","ALU + CU + registers","RAM + ROM","Monitor + keyboard","Hard disk + RAM",""],
+["Which is the fastest memory?","Registers","Cache","RAM","Hard disk",""],
+["IPv6 address length?","128-bit","32-bit","64-bit","256-bit",""]
+],
+"Static GK": [
+["India's first passenger train ran in?","1853","1857","1835","1869","Bori Bunder → Thane"],
+["India's first metro city?","Kolkata","Delhi","Mumbai","Chennai","1984"],
+["National flag was designed by?","Pingali Venkayya","Tagore","Bankim Chandra","Nehru",""],
+["Players per side in kabaddi?","7","6","9","11",""],
+["Thomas Cup is linked with?","Badminton","Tennis","Hockey","Football",""],
+["Author of 'Wings of Fire'?","A.P.J. Abdul Kalam","Nehru","Gandhi","Khushwant Singh",""],
+["Currency of Bhutan?","Ngultrum","Taka","Rupee","Kyat",""],
+["'Pink City' of India?","Jaipur","Jodhpur","Udaipur","Jaisalmer",""],
+["First Indian in space?","Rakesh Sharma","Kalpana Chawla","Sunita Williams","Shubhanshu Shukla","1984"],
+["Rail Budget was merged with the Union Budget in?","2017","2014","2016","2019",""],
+["National Sports Day is on?","29 August","15 August","2 October","14 November","Dhyan Chand's birthday"]
+],
+"Census": [
+["India's sex ratio in Census 2011?","943","940","933","950",""],
+["State with the lowest sex ratio (2011)?","Haryana","Punjab","Bihar","Rajasthan","879"],
+["State with the highest literacy (2011)?","Kerala","Mizoram","Goa","Tripura",""],
+["Census 2027 is India's which census?","16th","15th","8th","17th","8th after independence"],
+["Census 2027 counts caste for the first time since?","1931","1941","1951","1872",""],
+["Reference date of Census 2027?","1 March 2027","1 January 2027","1 October 2026","1 April 2026","Snow-bound areas: 1 Oct 2026"],
+["First synchronous census of India was held in?","1881","1872","1891","1901","Under Lord Ripon"]
+],
+"Current Affairs": [
+["India's 18th railway zone?","South Coast Railway","East Coast Railway","South Central Railway","North Eastern Railway","HQ Visakhapatnam"],
+["18th BRICS Summit (2026) was held in?","New Delhi","Kazan","Rio de Janeiro","Johannesburg",""],
+["Which law replaced MGNREGA in 2026?","VB-G RAM G","PM-SVANidhi","PMGKAY","Mission Samriddh Gaon",""],
+["Host of the Commonwealth Games 2026?","Glasgow","Birmingham","Victoria","Gold Coast",""],
+["India's total medals at CWG 2026?","39","61","45","26","13 gold, 4th place"],
+["Nobel Peace Prize 2026?","Navi Pillay","Narges Mohammadi","Maria Corina Machado","Kailash Satyarthi",""],
+["Winner of the FIFA World Cup 2026?","Spain","Argentina","France","England","Beat Argentina 1–0"],
+["India's 29th Chief of the Air Staff?","Ashutosh Dixit","A.P. Singh","V.R. Chaudhari","Dhiraj Seth",""],
+["Host of the Asian Games 2026?","Aichi-Nagoya","Hangzhou","Jakarta","Doha","India 4th, 85 medals"],
+["Which ISRO rocket launched NVS-03 (Oct 2026)?","GSLV-F18","PSLV-C62","LVM3-M6","SSLV-D4",""],
+["Which Indian site became a UNESCO World Heritage Site in July 2026?","Sarnath","Nalanda","Bodh Gaya","Hampi",""],
+["Who won the ICC Men's T20 World Cup 2026?","India","New Zealand","Australia","England",""]
+]
+};
+
+// Small seeded shuffle so options stay in the same order on every visit
+function rng(seed){ return () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }; }
+function shuffle(arr, seed){ const r = rng(seed), a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+const topics = Object.keys(D);
+const all = [];
+topics.forEach((t, ti) => D[t].forEach((q, qi) => all.push({ t, q:q[0], ans:q[1], opts:shuffle([q[1], q[2], q[3], q[4]], ti * 100 + qi + 7), ex:q[5] || '' })));
+
+let cur = 'Mixed', right = 0, wrong = 0, skipped = 0;
+const tabs = document.getElementById('tabs'), list = document.getElementById('list'), score = document.getElementById('score');
+
+function drawTabs(){
+  const names = ['Mixed', ...topics];
+  tabs.innerHTML = names.map(n => `<button type="button" data-t="${esc(n)}" class="${n === cur ? 'on' : ''}">${esc(n)} (${n === 'Mixed' ? all.length : D[n].length})</button>`).join('');
+}
+function drawScore(){
+  const net = right - wrong / 3;
+  score.innerHTML = `Score: ${net.toFixed(2)} <span>· sahi ${right} · galat ${wrong} · skip ${skipped}</span>`;
+}
+function drawList(){
+  let qs = cur === 'Mixed' ? shuffle(all, 99) : all.filter(x => x.t === cur);
+  list.innerHTML = qs.map((x, i) => `<div class="q" data-i="${all.indexOf(x)}">
+    <div class="t">${i + 1}. ${esc(x.t)}</div>
+    <p>${esc(x.q)}</p>
+    <div class="opts">${x.opts.map(o => `<button type="button" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+    <button type="button" class="skip">Skip</button>
+    <div class="ex">✔ ${esc(x.ans)}${x.ex ? ' · ' + esc(x.ex) : ''}</div>
+  </div>`).join('');
+}
+function reset(){ right = 0; wrong = 0; skipped = 0; drawTabs(); drawList(); drawScore(); }
+
+tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cur = b.dataset.t; reset(); window.scrollTo(0, 0); });
+document.getElementById('reset').addEventListener('click', reset);
+list.addEventListener('click', e => {
+  const card = e.target.closest('.q'); if (!card || card.classList.contains('done')) return;
+  const x = all[+card.dataset.i];
+  if (e.target.classList.contains('skip')) { card.classList.add('done'); skipped++; card.querySelectorAll('.opts button').forEach(b => { b.disabled = true; if (b.dataset.o === x.ans) b.classList.add('ok'); }); drawScore(); return; }
+  const b = e.target.closest('.opts button'); if (!b) return;
+  card.classList.add('done');
+  card.querySelectorAll('.opts button').forEach(o => { o.disabled = true; if (o.dataset.o === x.ans) o.classList.add('ok'); });
+  if (b.dataset.o === x.ans) right++; else { wrong++; b.classList.add('bad'); }
+  drawScore();
+});
+
+reset();
+}
+</script>
+</body>
+</html>
