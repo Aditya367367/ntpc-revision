@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="utf-8">
@@ -44,6 +44,12 @@
   .q p { margin:3px 0; font-size:14px; }
   .q .s { color:#24324a; background:#f1f5fc; padding:4px 8px; border-radius:6px; }
   .q .k { color:var(--tip); font-size:13px; }
+  .venn { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px; }
+  .venn figure { margin:0; border:1px solid var(--line); border-radius:8px; padding:6px; text-align:center; background:#fcfdff; }
+  .venn svg { width:100%; height:70px; }
+  .venn circle { fill-opacity:.18; stroke-width:2; }
+  .venn .c1 { fill:#2457c5; stroke:#2457c5; } .venn .c2 { fill:#1d7a46; stroke:#1d7a46; } .venn .c3 { fill:#c2410c; stroke:#c2410c; }
+  .venn figcaption { font-size:12px; color:var(--muted); line-height:1.35; }
   .b { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:600; padding:1px 8px; border-radius:20px; }
   @media print { body { background:#fff; } section { break-inside:avoid; border-color:#ccc; } details { border:none; padding:0; } details p { display:block; } .plan { display:none; } }
 </style>
@@ -56,11 +62,12 @@
 
 <nav class="plan">
   <a href="#plan"><b>1</b> Exam strategy</a>
-  <a href="#mrep"><b>9</b> Maths PYQ repeats</a>
+  <a href="#mrep"><b>8</b> Maths PYQ repeats</a>
   <a href="#mtrick"><b>3</b> Maths tricks</a>
   <a href="#mmem"><b>4</b> Maths memory tricks</a>
   <a href="#series"><b>3</b> Number series</a>
-  <a href="#reason"><b>6</b> Reasoning</a>
+  <a href="#reason"><b>5</b> Reasoning</a>
+  <a href="#rspeed"><b>4</b> Reasoning speed &amp; tricks</a>
   <a href="#computer"><b>2</b> Computer Awareness</a>
   <a href="#gastatic"><b>2</b> PYQ Shortcuts · Days</a>
   <a href="#polity"><b>2</b> Polity</a>
@@ -69,18 +76,18 @@
   <a href="#art"><b>2</b> Art &amp; Culture</a>
   <a href="#env"><b>2</b> Environment</a>
   <a href="#bio"><b>2</b> Biology</a>
-  <a href="#phychem"><b>3</b> Physics &amp; Chemistry</a>
+  <a href="#phychem"><b>2</b> Physics &amp; Chemistry</a>
   <a href="#geo"><b>2</b> Geography</a>
   <a href="#census"><b>2</b> Census 2011 &amp; 2027</a>
   <a href="#static"><b>2</b> Static GK</a>
   <a href="#hist"><b>1</b> Alauddin</a>
-  <a href="#eco"><b>3</b> Economy</a>
+  <a href="#eco"><b>2</b> Economy</a>
   <a href="#cal"><b>1</b> Calendar</a>
   <a href="#ca"><b>3</b> Current Affairs</a>
   <a href="#test"><b>1</b> Quick Test</a>
 </nav>
 <p class="small">Numbers are minutes. Total = 60 minutes.</p>
-<p><a href="mcq.html" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px">📝 MCQ Practice – 207 questions, har topic ke →</a></p>
+<p><a href="mcq.html" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px">📝 MCQ Practice – 225 questions, har topic ke →</a></p>
 
 <!-- ============ STRATEGY ============ -->
 <section id="plan">
@@ -110,7 +117,7 @@
 
 <!-- ============ MATHS REPEATS ============ -->
 <section id="mrep">
-<h2>A. Maths – PYQ repeat questions <span class="t">9 min</span></h2>
+<h2>A. Maths – PYQ repeat questions <span class="t">8 min</span></h2>
 <p class="small">The badge shows how many shifts this exact question type came in. Same sawaal, naye number.</p>
 
 <div class="qs">
@@ -337,7 +344,7 @@ Two successive discounts 20% and 10% = 20 + 10 − 2 = <b>28%</b></p></div>
 
 <!-- ============ REASONING ============ -->
 <section id="reason">
-<h2>D. Reasoning – fixed question types <span class="t">6 min</span></h2>
+<h2>D. Reasoning – fixed question types <span class="t">5 min</span></h2>
 <div class="qs">
 <div class="q"><span class="b">2 per shift</span><h4>Word coding</h4>
 <p>CARD = 4628, NEAT = 3574. A = ?</p>
@@ -454,6 +461,76 @@ Two successive discounts 20% and 10% = 20 + 10 − 2 = <b>28%</b></p></div>
 
 <h3>Full forms</h3>
 <p class="small">CPU Central Processing Unit · ALU Arithmetic Logic Unit · RAM Random Access Memory · ROM Read Only Memory · BIOS Basic Input Output System · USB Universal Serial Bus · URL Uniform Resource Locator · HTML HyperText Markup Language · PDF Portable Document Format · GUI Graphical User Interface · ASCII American Standard Code for Information Interchange · UPS Uninterruptible Power Supply · OCR Optical Character Recognition · MICR Magnetic Ink Character Recognition · OMR Optical Mark Recognition</p>
+</div>
+</div>
+</section>
+
+<!-- ============ REASONING SPEED & TRICKS ============ -->
+<section id="rspeed">
+<h2>D2. Reasoning – speed plan &amp; tricks <span class="t">4 min</span></h2>
+
+<div class="trap"><b>Agar ek sawaal pe 3–5 min lag rahe hain:</b> problem tricks ki nahi, <b>order</b> ki hai. 30 sawaal / 27 min = <b>~50 second per sawaal</b>. Koi sawaal 60 second mein na khule, <b>chhod ke aage badh</b>, end mein wapas aana.</div>
+
+<div class="grid">
+<div>
+<h3>Kis order mein karna hai</h3>
+<table>
+<tr><th>Round</th><th>Types</th><th>Target</th></tr>
+<tr><td>1st round (fast)</td><td>Number series · sign change · digit operations · odd one out · analogy · word coding (common letter) · symbol series · direction · Venn</td><td>20–40 sec each</td></tr>
+<tr><td>2nd round</td><td>Coding-decoding · blood relation code · syllogism · ranking · clock · calendar · dice</td><td>40–60 sec each</td></tr>
+<tr><td>Last (if time)</td><td>Seating puzzles · data sufficiency · statement–conclusion</td><td>Skip if &gt; 90 sec</td></tr>
+</table>
+<ul>
+<li><b>Options se ulta chal:</b> poora word decode mat kar. Pattern 2 letters se pakad, phir sirf options ka <b>pehla letter</b> check kar. Usually 3 options wahin kat jaate hain.</li>
+<li>Exam shuru hote hi rough sheet pe likh le: <b>A1 … Z26</b>, EJOTY aur opposite pairs (neeche). 30 second lagenge, har coding sawaal mein time bachega.</li>
+<li>Negative marking hai, toh atke hue sawaal pe tukka nahi. Skip.</li>
+</ul>
+
+<h3>Alphabet tools (rough sheet pe likh)</h3>
+<ul>
+<li><b>EJOTY</b> = 5, 10, 15, 20, 25 · baaki letters inke aas-paas se gin (R = T − 2 = 18)</li>
+<li>Ulta position = <b>27 − n</b> (M = 13 → 14th from the end)</li>
+<li>Opposite pairs (sum 27): <b>AZ · BY · CX · DW · EV · FU · GT · HS · IR · JQ · KP · LO · MN</b><br>
+<span class="small">Yaad karne ke liye: "BoY, CruX, DeW, EVe, FUn, GiTa, HouSe, IRon, JQ, KaPil, LOve, MaN"</span></li>
+</ul>
+
+<h3>Coding-decoding: 6 types</h3>
+<table>
+<tr><th>Type</th><th>Example</th><th>Answer</th></tr>
+<tr><td>Shift (+1, −1, +2…)</td><td>CAT = DBU, DOG = ?</td><td>+1 → <b>EPH</b></td></tr>
+<tr><td>Reverse</td><td>LAMP = PMAL, DESK = ?</td><td><b>KSED</b></td></tr>
+<tr><td>Opposite letter</td><td>GOOD = TLLW, BAD = ?</td><td>B↔Y, A↔Z, D↔W → <b>YZW</b></td></tr>
+<tr><td>Position sum</td><td>ACE = 9, BAD = ?</td><td>2 + 1 + 4 = <b>7</b></td></tr>
+<tr><td>Letter = number</td><td>CAB = 312, BAD = ?</td><td><b>214</b></td></tr>
+<tr><td>Sentence coding</td><td>"sky is blue" = ka pa ta · "blue is nice" = ta ma ka · sky = ?</td><td>Common "is blue" = ka ta → sky = <b>pa</b></td></tr>
+</table>
+<p class="small"><b>2-letter test:</b> first letter of word vs first letter of code. Same gap again for the 2nd letter? → shift. Gap changes? → check reverse, then opposite. 3 checks, ~20 seconds.</p>
+</div>
+
+<div>
+<h3>Venn diagram – 5 shapes that come</h3>
+<div class="venn">
+<figure><svg viewBox="0 0 150 80" role="img" aria-label="Three separate circles"><circle cx="28" cy="40" r="22" class="c1"/><circle cx="75" cy="40" r="22" class="c2"/><circle cx="122" cy="40" r="22" class="c3"/></svg><figcaption><b>All separate</b><br>Pen, Bus, Apple</figcaption></figure>
+<figure><svg viewBox="0 0 150 80" role="img" aria-label="Three circles one inside another"><circle cx="75" cy="40" r="36" class="c1"/><circle cx="75" cy="44" r="24" class="c2"/><circle cx="75" cy="48" r="12" class="c3"/></svg><figcaption><b>One inside another</b><br>Second ⊂ Minute ⊂ Hour · Delhi ⊂ India ⊂ Asia</figcaption></figure>
+<figure><svg viewBox="0 0 150 80" role="img" aria-label="Two separate circles inside a big circle"><circle cx="75" cy="40" r="36" class="c1"/><circle cx="58" cy="42" r="14" class="c2"/><circle cx="92" cy="42" r="14" class="c3"/></svg><figcaption><b>Two separate inside one</b><br>Boys, Girls inside Students</figcaption></figure>
+<figure><svg viewBox="0 0 150 80" role="img" aria-label="Small circle inside big circle, third circle overlapping both"><circle cx="58" cy="40" r="32" class="c1"/><circle cx="50" cy="42" r="14" class="c2"/><circle cx="92" cy="40" r="24" class="c3"/></svg><figcaption><b>One inside, third cuts both</b><br>Mothers ⊂ Women; Doctors overlap</figcaption></figure>
+<figure><svg viewBox="0 0 150 80" role="img" aria-label="Two overlapping circles and one separate circle"><circle cx="35" cy="40" r="22" class="c1"/><circle cx="62" cy="40" r="22" class="c2"/><circle cx="122" cy="40" r="20" class="c3"/></svg><figcaption><b>Two overlap, one separate</b><br>Teachers &amp; Singers; Trees</figcaption></figure>
+</div>
+<p class="small"><b>Trick:</b> pehle check kar, kya koi ek doosre ke <b>andar</b> poora aata hai? (Delhi India mein.) Phir check kar, kya dono <b>kuch common</b> ho sakte hain? (Teacher singer ho sakta hai.) Bilkul alag cheezein → alag gole.</p>
+
+<h3>Other quick formulas</h3>
+<table>
+<tr><td>Ranking</td><td>Total = left + right − 1 · 15th from left, 10th from right → <b>24</b></td></tr>
+<tr><td>Clock angle</td><td>|30H − 5.5M| · 3:40 → |90 − 220| = <b>130°</b></td></tr>
+<tr><td>Clock facts</td><td>Hands overlap <b>22</b> times a day · right angle 44 times · straight line 44 times</td></tr>
+<tr><td>Mirror clock</td><td>11:60 − time · 4:20 → <b>7:40</b></td></tr>
+<tr><td>Cube cut (n per side)</td><td>3 faces painted = 8 · 2 faces = 12(n−2) · 1 face = 6(n−2)² · none = (n−2)³</td></tr>
+<tr><td>Dice</td><td>Two views with one common face: go clockwise from it in both; same positions are opposite · Standard dice: opposite faces add to 7</td></tr>
+<tr><td>Calendar</td><td>100 yrs = 5 odd days · 200 = 3 · 300 = 1 · 400 = 0</td></tr>
+<tr><td>Triangles</td><td>Lines from the top dividing the base into n parts → n(n+1)/2 triangles</td></tr>
+<tr><td>Inequality</td><td>All signs in the same direction (A &gt; B ≥ C) → conclusion follows · signs opposite (A &gt; B &lt; C) → no relation</td></tr>
+<tr><td>Missing number</td><td>Check each row: sum → product → squares → difference, in that order</td></tr>
+</table>
 </div>
 </div>
 </section>
@@ -1013,7 +1090,7 @@ Iron → anaemia · Iodine → goitre · Protein → Kwashiorkor · Protein+calo
 
 <!-- ============ PHYSICS & CHEMISTRY ============ -->
 <section id="phychem">
-<h2>Science – Physics &amp; Chemistry <span class="t">3 min</span></h2>
+<h2>Science – Physics &amp; Chemistry <span class="t">2 min</span></h2>
 <div class="grid">
 <div>
 <h3>SI units</h3>
@@ -1311,7 +1388,7 @@ Telephone – Graham Bell · Bulb – Edison · Radio – Marconi · TV – J.L.
 
 <!-- ============ ECONOMY ============ -->
 <section id="eco">
-<h2>5. Economy <span class="t">3 min</span></h2>
+<h2>5. Economy <span class="t">2 min</span></h2>
 <div class="grid">
 <div>
 <h3>RBI &amp; monetary policy</h3>
